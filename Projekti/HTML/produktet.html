@@ -4,222 +4,593 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mobileria Fjolla | Produktet</title>
-    <link rel="stylesheet" href="../CSS/style.css">
     <link rel="stylesheet" href="../CSS/produktet.css">
+    <script src="../JS/produktet.js"></script>
 </head>
 
 <body>
+
+    <!-- NAVBAR -->
     <header class="site-header">
-    <nav class="navbar">
-        <a href="../index.html" class="logo">
-            <img src="../img/llogo.png" alt="Mobileria Fjolla">
-        </a>
-        <ul class="nav-links">
-            <li><a href="ballina.html">Ballina</a></li>
-            <li><a href="produktet.html" class="active">Produktet</a></li>
-            <li><a href="../Faqja3/rreth-nesh.html">Rreth Nesh</a></li>
-            <li><a href="../Faqja4/kontakti.html">Kontakti</a></li>
-            <li><a href="../Faqja5/login.html">Kyqu</a></li>
-            <li><a href="../Faqja6/register.html">Regjistrohu</a></li>
-        </ul>
-    </nav>
-</header>
+        <nav class="navbar">
 
-<main>
-      <section class="products-hero">
-        <div class="products-hero-content">
-            <span class="products-label">KOLEKSIONI FJOLLA 2026</span>
-            <h1>Mobilje që e bëjnë shtëpinë tuaj të veçantë</h1>
-            <p>
-                Zbuloni koleksionin tonë të mobilieve moderne,
-                ku eleganca, rehatia dhe cilësia bashkohen në çdo detaj.
-            </p>
-            <a href="#koleksioni" class="products-hero-btn">
-                Eksploro Produktet
+            <a href="ballina.html" class="logo">
+                <img src="../Img/llogo.png" alt="Mobileria Fjolla">
             </a>
-        </div>
-    </section>
-   
 
- <section class="products-intro" id="koleksioni">
-        <span class="products-label">KOLEKSIONI YNË</span>
-        <h2>Gjeni mobilien perfekte</h2>
-        <p>
-            Nga salloni deri te dhoma e gjumit,
-            çdo hapësirë meriton stil dhe komoditet.
-        </p>
-    </section>
+            <ul class="nav-links">
+                <li><a href="ballina.html">Ballina</a></li>
+                <li><a href="produktet.html" class="active">Produktet</a></li>
+                <li><a href="rreth-nesh.html">Rreth Nesh</a></li>
+                <li><a href="kontakti.html">Kontakti</a></li>
+                <li><a href="login.html">Kyqu</a></li>
+                <li><a href="register.html">Regjistrohu</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section class="products-hero">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">
+                    <span></span> KOLEKSIONI MOBILERIA FJOLLA
+                </span>
+
+                <h1>
+                    Shtëpia juaj,<br>
+                    <span>stili juaj.</span>
+                </h1>
+
+                <p>
+                    Zbuloni koleksionet tona të mobilieve moderne
+                    dhe përfitoni nga ofertat speciale për çdo ambient
+                    të shtëpisë suaj.
+                </p>
+
+                <a href="#kategorite" class="hero-button">
+                    Zbulo Ofertat <span>→</span>
+                </a>
+
+            </div>
+
+            <div class="hero-decoration">
+                <div class="hero-circle"></div>
+                <span>FJOLLA</span>
+                <p>Elegancë në çdo detaj.</p>
+            </div>
+
+        </section>
+
+
+        <!-- CATEGORIES -->
+        <section class="categories-section" id="kategorite">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">ZGJIDH HAPËSIRËN TËNDE</span>
+                    <h2>Ofertat Ekskluzive</h2>
+                </div>
+
+                <p>
+                    Mobilie të përzgjedhura me kujdes
+                    për çdo kënd të shtëpisë.
+                </p>
+            </div>
+
+
+            <div class="category-grid">
+
+                <a href="#produktet" class="category-card"
+                   data-filter-link="ndenje">
+
+                    <img src="../Img/foto4.png" alt="Dhoma e Ndenjes">
+
+                    <div class="category-overlay">
+                        <span>01 / KOLEKSIONI</span>
+                        <h3>Dhoma e Ndenjes</h3>
+                        <p>Garnitura, komoda dhe tavolina</p>
+                        <span class="category-arrow">Eksploro →</span>
+                    </div>
+
+                </a>
+
+
+                <a href="#produktet" class="category-card"
+                   data-filter-link="gjumit">
+
+                    <img src="../Img/foto5.png" alt="Dhoma e Gjumit">
+
+                    <div class="category-overlay">
+                        <span>02 / KOLEKSIONI</span>
+                        <h3>Dhoma e Gjumit</h3>
+                        <p>Krevate, dollapë dhe komodina</p>
+                        <span class="category-arrow">Eksploro →</span>
+                    </div>
+
+                </a>
+
+
+                <a href="#produktet" class="category-card"
+                   data-filter-link="kuzhine">
+
+                    <img src="../Img/foto6.png" alt="Kuzhina">
+
+                    <div class="category-overlay">
+                        <span>03 / KOLEKSIONI</span>
+                        <h3>Kuzhina</h3>
+                        <p>Tavolina dhe mobilie kuzhine</p>
+                        <span class="category-arrow">Eksploro →</span>
+                    </div>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- OFFER OF THE WEEK -->
+        <section class="weekly-offer">
+
+            <div class="offer-image">
+
+                <img src="../Img/foto4.png"
+                     alt="Garniturë moderne në ofertë">
+
+                <span class="offer-sticker">OFERTË</span>
+
+            </div>
+
+
+            <div class="offer-content">
+
+                <span class="section-label">ZGJEDHJA E JAVËS</span>
+
+                <h2>Komfort që<br>flet me stil.</h2>
+
+                <p>
+                    Garnitura moderne Fjolla, e dizajnuar
+                    për rehati maksimale dhe elegancë
+                    në ambientin tuaj familjar.
+                </p>
+
+                <div class="offer-price">
+
+                    <span class="old-price">1,090.00 €</span>
+
+                    <span class="new-price">890.00 €</span>
+
+                    <span class="discount">-18%</span>
+
+                </div>
+
+                <a href="kontakti.html" class="offer-button">
+                    Interesohem për këtë produkt →
+                </a>
+
+                <small>Oferta speciale e koleksionit të përzgjedhur.</small>
+
+            </div>
+
+        </section>
+
+
+
+       
+        <section class="products-section" id="produktet">
+
+            <div class="section-heading products-heading">
+
+                <div>
+                    <span class="section-label">KOLEKSIONET TONA</span>
+                    <h2>Produktet më të pëlqyera</h2>
+                </div>
+
+                <p>
+                    Zgjedhni mobiliet që i përshtaten
+                    stilit dhe hapësirës suaj.
+                </p>
+
+            </div>
+
+
+            
+            <div class="filter-buttons">
+
+                <button class="filter-btn active" data-filter="all">
+                    Të gjitha
+                </button>
+
+                <button class="filter-btn" data-filter="ndenje">
+                    Dhoma e Ndenjes
+                </button>
+
+                <button class="filter-btn" data-filter="gjumit">
+                    Dhoma e Gjumit
+                </button>
+
+                <button class="filter-btn" data-filter="kuzhine">
+                    Kuzhina
+                </button>
+
+            </div>
+
+
+
+            <div class="product-grid">
+
+
+               
+                <article class="product-card" data-category="ndenje">
+
+                    <div class="product-image">
+
+                        <img src="../Img/foto4.png"
+                             alt="Garniturë Fjolla">
+
+                        <span class="sale-label">-18%</span>
+
+                    </div>
+
+                    <div class="product-details">
+
+                        <span class="product-category">DHOMA E NDENJES</span>
+
+                        <h3>Garniturë "Fjolla"</h3>
+
+                        <p>Stil modern, stof krem dhe rehati maksimale.</p>
+
+                        <div class="product-bottom">
+
+                            <div class="prices">
+                                <span class="previous-price">1,090 €</span>
+                                <strong>890 €</strong>
+                            </div>
+
+                            <a href="kontakti.html" class="product-link">
+                                →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+                
+                <article class="product-card" data-category="gjumit">
+
+                    <div class="product-image">
+
+                        <img src="../Img/foto5.png"
+                             alt="Dhoma e Gjumit Aurora">
+
+                        <span class="sale-label">-15%</span>
+
+                    </div>
+
+                    <div class="product-details">
+
+                        <span class="product-category">DHOMA E GJUMIT</span>
+
+                        <h3>Dhoma "Aurora"</h3>
+
+                        <p>Dizajn minimalist me hapësirë të bollshme.</p>
+
+                        <div class="product-bottom">
+
+                            <div class="prices">
+                                <span class="previous-price">765 €</span>
+                                <strong>650 €</strong>
+                            </div>
+
+                            <a href="kontakti.html" class="product-link">
+                                →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+               
+                <article class="product-card" data-category="kuzhine">
+
+                    <div class="product-image">
+
+                        <img src="../Img/foto6.png"
+                             alt="Tavolina Natura">
+
+                        <span class="sale-label">-10%</span>
+
+                    </div>
+
+                    <div class="product-details">
+
+                        <span class="product-category">KUZHINA</span>
+
+                        <h3>Tavolinë "Natura"</h3>
+
+                        <p>Dru lisi dhe gjashtë karrige elegante.</p>
+
+                        <div class="product-bottom">
+
+                            <div class="prices">
+                                <span class="previous-price">600 €</span>
+                                <strong>540 €</strong>
+                            </div>
+
+                            <a href="kontakti.html" class="product-link">
+                                →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+                
+                <article class="product-card" data-category="ndenje">
+
+                    <div class="product-image">
+
+                        <img src="../Img/foto4.png"
+                             alt="Garniturë moderne">
+
+                        <span class="sale-label">-12%</span>
+
+                    </div>
+
+                    <div class="product-details">
+
+                        <span class="product-category">DHOMA E NDENJES</span>
+
+                        <h3>Garniturë "Royal"</h3>
+
+                        <p>Elegancë dhe komoditet për familjen tuaj.</p>
+
+                        <div class="product-bottom">
+
+                            <div class="prices">
+                                <span class="previous-price">950 €</span>
+                                <strong>836 €</strong>
+                            </div>
+
+                            <a href="kontakti.html" class="product-link">
+                                →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+                
+                <article class="product-card" data-category="gjumit">
+
+                    <div class="product-image">
+
+                        <img src="../Img/foto5.png"
+                             alt="Dhomë gjumi moderne">
+
+                    </div>
+
+                    <div class="product-details">
+
+                        <span class="product-category">DHOMA E GJUMIT</span>
+
+                        <h3>Dhoma "Elegance"</h3>
+
+                        <p>Ngjyra të ngrohta dhe dizajn bashkëkohor.</p>
+
+                        <div class="product-bottom">
+
+                            <div class="prices">
+                                <strong>720 €</strong>
+                            </div>
+
+                            <a href="kontakti.html" class="product-link">
+                                →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+               
+                <article class="product-card" data-category="kuzhine">
+
+                    <div class="product-image">
+
+                        <img src="../Img/foto6.png"
+                             alt="Tavolinë moderne">
+
+                        <span class="sale-label">-10%</span>
+
+                    </div>
+
+                    <div class="product-details">
+
+                        <span class="product-category">KUZHINA</span>
+
+                        <h3>Set "Natura Plus"</h3>
+
+                        <p>Kombinim i drurit natyral me dizajn modern.</p>
+
+                        <div class="product-bottom">
+
+                            <div class="prices">
+                                <span class="previous-price">700 €</span>
+                                <strong>630 €</strong>
+                            </div>
+
+                            <a href="kontakti.html" class="product-link">
+                                →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+
+            <p class="no-products" id="noProducts">
+                Nuk ka produkte në këtë kategori.
+            </p>
+
+        </section>
+
+
+
+        
+        <section class="final-banner">
+
+            <span>GATI PËR NDRYSHIM?</span>
+
+            <h2>Shtëpia juaj meriton më të mirën.</h2>
+
+            <p>
+                Na kontaktoni dhe gjeni mobiliet perfekte
+                për ambientin tuaj.
+            </p>
+
+            <a href="kontakti.html">
+                Na Kontaktoni →
+            </a>
+
+        </section>
+
+    </main>
+
+
 
     
-    <section class="category-grid">
+    <footer class="main-footer">
 
-        <a href="#sallon" class="category-card">
-            <img src="../img/foto4.png" alt="Mobilie për sallon">
-            <div class="category-overlay">
-                <h3>Salloni</h3>
-                <span>Eksploro koleksionin →</span>
+        <div class="footer-top">
+
+            <div class="footer-brand">
+
+                <h2>Mobileria <span>Fjolla.</span></h2>
+
+                <p>
+                    Krijojmë hapësira që sjellin rehati,
+                    elegancë dhe ngrohtësi në çdo shtëpi.
+                    Cilësi në çdo detaj.
+                </p>
+
+                <div class="footer-socials">
+
+                    <a href="https://www.instagram.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Instagram">
+
+                        <svg viewBox="0 0 24 24">
+                            <rect x="3" y="3" width="18" height="18"
+                                  rx="5" fill="none"
+                                  stroke="currentColor" stroke-width="1.8"/>
+                            <circle cx="12" cy="12" r="4"
+                                    fill="none" stroke="currentColor"
+                                    stroke-width="1.8"/>
+                            <circle cx="17.5" cy="6.5" r="1.2"
+                                    fill="currentColor"/>
+                        </svg>
+
+                        <span>Instagram</span>
+                    </a>
+
+
+                    <a href="https://www.tiktok.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="TikTok">
+
+                        <svg viewBox="0 0 24 24">
+                            <path d="M14 3v11.2a4.2 4.2 0 1 1-3.4-4.1"
+                                  fill="none" stroke="currentColor"
+                                  stroke-width="2" stroke-linecap="round"/>
+                            <path d="M14 3c.4 2.5 2 4.1 4.5 4.5"
+                                  fill="none" stroke="currentColor"
+                                  stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+
+                        <span>TikTok</span>
+                    </a>
+
+                </div>
+
             </div>
-        </a>
 
-        <a href="#dhoma-gjumi" class="category-card">
-            <img src="../img/foto5.png" alt="Mobilie për dhomë gjumi">
-            <div class="category-overlay">
-                <h3>Dhoma e Gjumit</h3>
-                <span>Eksploro koleksionin →</span>
+
+            <div class="footer-links">
+
+                <h3>Linket</h3>
+
+                <a href="ballina.html">Ballina</a>
+                <a href="produktet.html">Produktet</a>
+                <a href="rreth-nesh.html">Rreth Nesh</a>
+                <a href="kontakti.html">Kontakti</a>
+
             </div>
-        </a>
 
-        <a href="#tryezari" class="category-card">
-            <img src="../img/foto6.png" alt="Mobilie për tryezari">
-            <div class="category-overlay">
-                <h3>Tryezaria</h3>
-                <span>Eksploro koleksionin →</span>
+
+            <div class="footer-contact">
+
+                <h3>Na Kontaktoni</h3>
+
+                <p>📍 Adresa e Mobilerisë Fjolla</p>
+                <p>☎ Numri i telefonit</p>
+                <p>✉ info@mobileriafjolla.com</p>
+
             </div>
-        </a>
 
-    </section>
+        </div>
 
-     <section class="category-grid">
 
-        <a href="#sallon" class="category-card">
-            <img src="../img/foto4.png" alt="Mobilie për sallon">
-            <div class="category-overlay">
-                <h3>Salloni</h3>
-                <span>Eksploro koleksionin →</span>
-            </div>
-        </a>
+        <div class="footer-bottom">
 
-        <a href="#dhoma-gjumi" class="category-card">
-            <img src="../img/foto5.png" alt="Mobilie për dhomë gjumi">
-            <div class="category-overlay">
-                <h3>Dhoma e Gjumit</h3>
-                <span>Eksploro koleksionin →</span>
-            </div>
-        </a>
+            <p>
+                © 2026 Mobileria Fjolla.
+                Të gjitha të drejtat e rezervuara.
+            </p>
 
-        <a href="#tryezari" class="category-card">
-            <img src="../img/foto6.png" alt="Mobilie për tryezari">
-            <div class="category-overlay">
-                <h3>Tryezaria</h3>
-                <span>Eksploro koleksionin →</span>
-            </div>
-        </a>
+            <span>Elegancë në çdo detaj.</span>
 
-    </section>
+        </div>
 
+    </footer>
+
+
+
+    
    
-    <section class="product-category" id="sallon">
-
-        <div class="category-heading">
-            <div>
-                <span class="products-label">KOMODITET DHE ELEGANCË</span>
-                <h2>Mobilie për Sallon</h2>
-                <p>Krijoni ambientin ideal për familjen dhe mysafirët tuaj.</p>
-            </div>
-        </div>
-
-        <div class="product-grid">
-
-            <article class="product-card">
-                <div class="product-image">
-                    <img src="../img/foto4.png" alt="Garniturë Fjolla">
-                    <span class="product-badge">E preferuar</span>
-                </div>
-                <div class="product-info">
-                    <span class="product-type">SALLON</span>
-                    <h3>Garniturë Këndore "Fjolla"</h3>
-                    <p>Stof rezistent në ngjyrë krem me strukturë druri ahu.</p>
-                    <div class="product-bottom">
-                        <span class="product-price">890.00 €</span>
-                        <a href="../Faqja4/kontakti.html" class="product-btn">Porosit</a>
-                    </div>
-                </div>
-            </article>
-
-            <article class="product-card">
-                <div class="product-image">
-                    <img src="../img/fotojaa1.png" alt="Garniturë moderne">
-                </div>
-                <div class="product-info">
-                    <span class="product-type">SALLON</span>
-                    <h3>Garniturë Elegance</h3>
-                    <p>Dizajn minimalist dhe rehati për çdo ambient modern.</p>
-                    <div class="product-bottom">
-                        <span class="product-price">950.00 €</span>
-                        <a href="../Faqja4/kontakti.html" class="product-btn">Porosit</a>
-                    </div>
-                </div>
-            </article>
-
-            <article class="product-card">
-                <div class="product-image">
-                    <img src="../img/foto3.png" alt="Mobilie moderne">
-                </div>
-                <div class="product-info">
-                    <span class="product-type">SALLON</span>
-                    <h3>Koleksioni Modern</h3>
-                    <p>Mobilie me linja elegante dhe përfundim cilësor.</p>
-                    <div class="product-bottom">
-                        <span class="product-price">780.00 €</span>
-                        <a href="../Faqja4/kontakti.html" class="product-btn">Porosit</a>
-                    </div>
-                </div>
-            </article>
-
-        </div>
-    </section>
-
-   
-    <section class="product-category" id="dhoma-gjumi">
-
-        <div class="category-heading">
-            <div>
-                <span class="products-label">QETËSI DHE REHATI</span>
-                <h2>Dhoma e Gjumit</h2>
-                <p>Hapësira të krijuara për pushim dhe relaksim.</p>
-            </div>
-        </div>
-
-        <div class="product-grid">
-
-            <article class="product-card">
-                <div class="product-image">
-                    <img src="../img/foto5.png" alt="Dhoma e gjumit Aurora">
-                    <span class="product-badge">Koleksion i ri</span>
-                </div>
-                <div class="product-info">
-                    <span class="product-type">DHOMË GJUMI</span>
-                    <h3>Dhoma e Gjumit "Aurora"</h3>
-                    <p>Dizajn modern me hapësirë të bollshme ruajtjeje.</p>
-                    <div class="product-bottom">
-                        <span class="product-price">650.00 €</span>
-                        <a href="../Faqja4/kontakti.html" class="product-btn">Porosit</a>
-                    </div>
-                </div>
-            </article>
-
-            <article class="product-card">
-                <div class="product-image">
-                    <img src="../img/foto2.png" alt="Dhoma e gjumit Relax">
-                </div>
-                <div class="product-info">
-                    <span class="product-type">DHOMË GJUMI</span>
-                    <h3>Dhoma "Relax"</h3>
-                    <p>Harmoni e ngjyrave dhe komoditet në çdo detaj.</p>
-                    <div class="product-bottom">
-                        <span class="product-price">720.00 €</span>
-                        <a href="../Faqja4/kontakti.html" class="product-btn">Porosit</a>
-                    </div>
-                </div>
-            </article>
-
-        </div>
-    </section>
-
-
-
-
-
-
 
 </body>
+</html>
