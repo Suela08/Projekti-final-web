@@ -338,27 +338,27 @@ line-height: 1.8;
 /* FOOTER BOTTOM */
 
 .footer-bottom {
-    max-width: 1400px;
-    margin: auto;
-    padding-top: 23px;
-    border-top: 1px solid #50443B;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 15px;
-    flex-wrap: wrap;
+max-width: 1400px;
+margin: auto;
+padding-top: 23px;
+border-top: 1px solid #50443B;
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 15px;
+flex-wrap: wrap;
 }
 
 .footer-bottom p {
-    color: #AFA197;
-    font-size: 0.75rem;
+color: #AFA197;
+font-size: 0.75rem;
 }
 
 .footer-bottom span {
-    color: var(--gold);
-    font-family: 'Playfair Display', serif;
-    font-style: italic;
-    font-size: 0.875rem;
+color: var(--gold);
+font-family: 'Playfair Display', serif;
+font-style: italic;
+font-size: 0.875rem;
 }
 /* =====================================
 RESPONSIVE TABLET
@@ -387,5 +387,62 @@ gap: 40px 25px;
 
 .footer-brand {
 grid-column: 1 / -1;
+}
+}
+
+/* =====================================
+RESPONSIVE MOBILE
+===================================== */
+
+@media (max-width: 600px) {
+main.about-page {
+padding: 20px 4% 45px;
+}
+
+.site-header {
+padding: 12px 4%;
+}
+
+.logo img {
+height: 60px;
+}
+
+.nav-links {
+gap: 10px 15px;
+}
+
+.nav-links a {
+font-size: 0.75rem;
+}
+
+.about-card,
+.services-panel {
+padding: 24px 20px;
+}
+
+.about-card h1 {
+font-size: 1.875rem;
+}
+
+.stats-row {
+grid-template-columns: 1fr;
+}
+
+.main-footer {
+padding: 45px 7% 22px;
+}
+
+.footer-top {
+grid-template-columns: 1fr;
+gap: 35px;
+}
+
+.footer-brand {
+grid-column: auto;
+}
+
+.footer-bottom {
+flex-direction: column;
+text-align: center;
 }
 }
