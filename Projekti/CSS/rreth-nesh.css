@@ -223,3 +223,34 @@ color: var(--white);
 text-decoration: underline;
 }
 
+/* =====================================
+FOOTER
+===================================== */
+
+.main-footer {
+background: var(--dark);
+color: var(--white);
+padding: 65px 8% 25px;
+margin-top: 70px;
+}
+
+.footer-top {
+max-width: 1400px;
+margin: auto;
+display: grid;
+grid-template-columns: 1.5fr 1fr 1.2fr;
+gap: 70px;
+padding-bottom: 50px;
+}
+
+.footer-brand h2 {
+font-family: 'Playfair Display', serif;
+font-size: 1.875rem;
+font-weight: 500;
+color: var(--white);
+margin-bottom: 20px;
+}
+
+.footer-brand h2 span {
+color: var(--gold);
+}
