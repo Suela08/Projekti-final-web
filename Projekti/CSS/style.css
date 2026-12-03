@@ -354,7 +354,7 @@ gap: 25px;
 }
 
 .card {
-background: white;
+background: #FFFFFF;
 border: 1px solid var(--border);
 overflow: hidden;
 display: flex;
