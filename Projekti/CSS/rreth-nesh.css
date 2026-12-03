@@ -254,3 +254,47 @@ margin-bottom: 20px;
 .footer-brand h2 span {
 color: var(--gold);
 }
+
+.footer-brand p {
+max-width: 340px;
+color: #C9BEB3;
+font-size: 0.8125rem;
+line-height: 2;
+}
+
+/* SOCIAL MEDIA */
+
+.footer-socials {
+display: flex;
+gap: 12px;
+margin-top: 25px;
+flex-wrap: wrap;
+}
+
+.footer-socials a {
+display: inline-flex;
+align-items: center;
+gap: 10px;
+padding: 11px 16px;
+border: 1px solid #766354;
+color: #D9C8B7;
+text-decoration: none;
+font-size: 0.75rem;
+font-weight: 600;
+transition: 0.3s ease;
+}
+
+.footer-socials svg {
+width: 19px;
+height: 19px;
+flex-shrink: 0;
+}
+
+.footer-socials a:hover {
+background: var(--gold);
+border-color: var(--gold);
+color: var(--white);
+transform: translateY(-4px);
+}
+
+
