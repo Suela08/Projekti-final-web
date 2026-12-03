@@ -75,7 +75,7 @@ gap: 30px;
 
 .nav-links a {
 color: var(--brown);
-font-size: 14px;
+font-size: 0.875rem;
 font-weight: 600;
 text-decoration: none;
 transition: 0.3s;
@@ -168,7 +168,7 @@ display: inline-block;
 color: white;
 background: var(--gold);
 padding: 8px 17px;
-font-size: 11px;
+font-size: 0.6875rem;
 font-weight: 700;
 letter-spacing: 2px;
 text-transform: uppercase;
@@ -177,7 +177,7 @@ margin-bottom: 22px;
 
 .slide-content h1 {
 font-family: 'Playfair Display', serif;
-font-size: clamp(35px, 4.5vw, 58px);
+font-size: clamp(2.25rem, 5vw, 3.5rem);
 line-height: 1.15;
 font-weight: 500;
 margin-bottom: 20px;
@@ -186,7 +186,7 @@ color: white;
 
 .slide-content p {
 color: #F1EAE3;
-font-size: 16px;
+font-size: 1rem;
 max-width: 500px;
 margin-bottom: 30px;
 line-height: 1.9;
@@ -205,7 +205,7 @@ display: inline-flex;
 align-items: center;
 justify-content: center;
 padding: 13px 25px;
-font-size: 13px;
+font-size: 0.8125rem;
 font-weight: 700;
 text-decoration: none;
 border: 1px solid transparent;
@@ -246,7 +246,7 @@ border-radius: 50%;
 background: rgba(255,255,255,0.9);
 color: var(--brown);
 border: none;
-font-size: 18px;
+font-size: 1.125rem;
 cursor: pointer;
 transition: 0.3s;
 }
@@ -314,13 +314,13 @@ box-shadow: 0 12px 30px rgba(73,55,44,0.08);
 .feature-item h3 {
 font-family: 'Playfair Display', serif;
 color: var(--brown);
-font-size: 20px;
+font-size: 1.25rem;
 margin-bottom: 9px;
 }
 
 .feature-item p {
 color: var(--text);
-font-size: 13px;
+font-size: 0.8125rem;
 line-height: 1.8;
 }
 
@@ -338,14 +338,14 @@ margin-bottom: 45px;
 .section-title h2 {
 font-family: 'Playfair Display', serif;
 color: var(--brown);
-font-size: 38px;
+font-size: 2.375rem;
 font-weight: 500;
 margin-bottom: 10px;
 }
 
 .section-title p {
 color: var(--text);
-font-size: 14px;
+font-size: 0.875rem;
 }
 
 .cards-flex {
@@ -390,7 +390,7 @@ gap: 25px;
 
 .card-tag {
 color: var(--gold);
-font-size: 11px;
+font-size: 0.6875rem;
 font-weight: 700;
 letter-spacing: 1.5px;
 text-transform: uppercase;
@@ -399,13 +399,13 @@ text-transform: uppercase;
 .card-body h3 {
 font-family: 'Playfair Display', serif;
 color: var(--brown);
-font-size: 21px;
+font-size: 1.3125rem;
 margin: 9px 0;
 }
 
 .card-body p {
 color: var(--text);
-font-size: 13px;
+font-size: 0.8125rem;
 line-height: 1.8;
 }
 
@@ -421,11 +421,11 @@ padding-top: 18px;
 
 .price {
 color: var(--brown);
-font-size: 21px;
+font-size: 1.3125rem;
 font-weight: 700;
 }
 
-/* FOOTER */
+
 
 /* FOOTER */
 
@@ -452,7 +452,7 @@ max-width: 340px;
 
 .footer-brand h2 {
 font-family: 'Playfair Display', serif;
-font-size: 26px;
+font-size: 1.625rem;
 font-weight: 500;
 color: var(--white);
 margin-bottom: 14px;
@@ -464,7 +464,7 @@ color: var(--gold);
 
 .footer-brand p {
 color: #C9BEB3;
-font-size: 13px;
+font-size: 0.8125rem;
 line-height: 1.8;
 }
 
@@ -483,7 +483,7 @@ justify-content: center;
 gap: 10px;
 color: var(--cream);
 text-decoration: none;
-font-size: 13px;
+font-size: 0.8125rem;
 font-weight: 500;
 padding: 11px 20px;
 border: 1px solid rgba(233, 225, 215, 0.25);
@@ -514,7 +514,7 @@ gap: 12px;
 .footer-links h3,
 .footer-contact h3 {
 font-family: 'Playfair Display', serif;
-font-size: 18px;
+font-size: 1.125rem;
 font-weight: 500;
 color: var(--white);
 margin-bottom: 6px;
@@ -523,7 +523,7 @@ margin-bottom: 6px;
 .footer-links a,
 .footer-contact p {
 color: #C9BEB3;
-font-size: 13px;
+font-size: 0.8125rem;
 text-decoration: none;
 transition: 0.25s ease;
 }
@@ -547,7 +547,7 @@ flex-wrap: wrap;
 .footer-bottom p,
 .footer-bottom span {
 color: #C9BEB3;
-font-size: 12px;
+font-size: 0.75rem;
 }
 
 /* RESPONSIVE DESIGN */
@@ -591,7 +591,7 @@ gap: 10px 15px;
 }
 
 .nav-links a {
-font-size: 12px;
+font-size: 0.75rem;
 }
 
 .slider-section {
@@ -607,11 +607,11 @@ background: rgba(35,27,22,0.62);
 }
 
 .slide-content h1 {
-font-size: 34px;
+font-size: 2.125rem;
 }
 
 .slide-content p {
-font-size: 13px;
+font-size: 0.8125rem;
 }
 
 .slide-actions {
@@ -621,7 +621,7 @@ justify-content: center;
 .slider-btn {
 width: 34px;
 height: 34px;
-font-size: 14px;
+font-size: 0.875rem;
 }
 
 .prev-btn {
@@ -643,7 +643,7 @@ padding: 23px;
 }
 
 .section-title h2 {
-font-size: 30px;
+font-size: 1.875rem;
 }
 
 .cards-flex {
