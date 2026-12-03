@@ -28,3 +28,40 @@ body {
     flex-direction: column;
 }
 
+/* =====================================
+   NAVIGATION / HEADER
+   ===================================== */
+
+.site-header {
+    background: rgba(255, 255, 255, 0.97);
+    padding: 12px 6%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    max-width: 1400px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 8px 4%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo img {
+    height: 68px;
+    width: auto;
+    max-width: 240px;
+    object-fit: contain;
+    transform: scale(1.25);
+    transform-origin: left center;
+}
