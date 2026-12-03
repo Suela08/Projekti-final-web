@@ -1,0 +1,30 @@
+:root {
+    --cream: #F7F4EE;
+    --white: #FFFFFF;
+    --brown: #49372C;
+    --dark: #29221E;
+    --gold: #B18A62;
+    --text: #776A60;
+    --border: #E9E1D7;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
