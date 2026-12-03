@@ -360,3 +360,32 @@ line-height: 1.8;
     font-style: italic;
     font-size: 0.875rem;
 }
+/* =====================================
+RESPONSIVE TABLET
+===================================== */
+
+@media (max-width: 900px) {
+.navbar {
+flex-direction: column;
+padding: 10px 0;
+}
+
+.nav-links {
+justify-content: center;
+flex-wrap: wrap;
+gap: 15px 22px;
+}
+
+.about-grid {
+grid-template-columns: 1fr;
+}
+
+.footer-top {
+grid-template-columns: 1fr 1fr;
+gap: 40px 25px;
+}
+
+.footer-brand {
+grid-column: 1 / -1;
+}
+}
