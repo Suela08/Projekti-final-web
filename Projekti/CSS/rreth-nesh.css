@@ -298,3 +298,39 @@ transform: translateY(-4px);
 }
 
 
+/* FOOTER LINKS */
+
+.footer-links,
+.footer-contact {
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+font-family: 'Playfair Display', serif;
+font-size: 1.3125rem;
+font-weight: 500;
+color: var(--white);
+margin-bottom: 8px;
+}
+
+.footer-links a {
+color: #C9BEB3;
+font-size: 0.8125rem;
+text-decoration: none;
+transition: 0.3s;
+width: fit-content;
+}
+
+.footer-links a:hover {
+color: var(--gold);
+padding-left: 6px;
+}
+
+.footer-contact p {
+color: #C9BEB3;
+font-size: 0.8125rem;
+line-height: 1.8;
+}
